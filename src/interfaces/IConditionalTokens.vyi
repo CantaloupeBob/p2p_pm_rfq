@@ -1,0 +1,12 @@
+# pragma version ^0.4.1
+
+
+@external
+def safeBatchTransferFrom(
+    _from: address,
+    _to: address,
+    _ids: DynArray[uint256, 5],
+    _values: DynArray[uint256, 5],
+    _data: Bytes[1],
+):
+    ...
